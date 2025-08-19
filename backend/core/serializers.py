@@ -24,3 +24,15 @@ class KhachHangSerializer(serializers.ModelSerializer):
         return user
 
 
+from rest_framework import serializers
+from .models import SanPham
+class SanPhamSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = SanPham
+        fields = '__all__'  
+
+def get_anh_dai_dien(self, obj):
+        request = self.context.get('request')
+        if obj.anh_dai_dien:
+            return request.build_absolute_uri(obj.anh_dai_dien.url)
+        return None

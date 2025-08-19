@@ -6,7 +6,7 @@ export default function (to, from, next) {
   const token = localStorage.getItem("chia_khoa");
   if (!token) {
     // Nếu không có token, chuyển hướng luôn sang đăng nhập
-    next("/dang-nhap");
+    next("/");
     toaster.error("Bạn chưa đăng nhập!");
     return;
   }
@@ -20,13 +20,13 @@ export default function (to, from, next) {
       if (res.data.status) {
         next();
       } else {
-        next("/dang-nhap");
+        next("/");
         toaster.error(res.data.message);
       }
     })
     .catch((err) => {
       // Nếu có lỗi (ví dụ token sai), cũng chuyển hướng
-      next("/dang-nhap");
+      next("/");
       toaster.error("Phiên đăng nhập hết hạn hoặc không hợp lệ!");
     });
 }

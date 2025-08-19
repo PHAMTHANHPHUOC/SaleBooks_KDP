@@ -4,18 +4,17 @@ const routes = [
     {
         path: '/', component: () => import('../components/NguoiDung/home/index.vue'),
         meta : {layout : 'client'},
-        beforeEnter: KiemTraKhachHang,
     },
     {
-        path: '/dang-ky', component: () => import('../components/NguoiDung/DangKy/index.vue'),
+        path: '/khach-hang/dang-ky', component: () => import('../components/NguoiDung/DangKy/index.vue'),
         
     },
     {
-        path: '/dang-nhap', component: () => import('../components/NguoiDung/DangNhap/index.vue'),
+        path: '/khach-hang/dang-nhap', component: () => import('../components/NguoiDung/DangNhap/index.vue'),
         
     },
     {
-        path: '/quen-mat-khau', component: () => import('../components/NguoiDung/QuenMatKhau/index.vue'),
+        path: '/khach-hang/quen-mat-khau', component: () => import('../components/NguoiDung/QuenMatKhau/index.vue'),
         
     },
    

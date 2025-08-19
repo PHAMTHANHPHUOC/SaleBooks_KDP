@@ -22,357 +22,17 @@
                 </div>
                 <div class="top-menu ms-auto">
                     <ul class="navbar-nav align-items-center">
-                        <li class="nav-item mobile-search-icon">
+                        <li class="nav-item mobile-search-icon ">
                             <a class="nav-link" href="#"> <i class='bx bx-search'></i>
                             </a>
                         </li>
                         <li class="nav-item dropdown dropdown-large">
-                            <a class="nav-link dropdown-toggle dropdown-toggle-nocaret" href="#" role="button"
-                                data-bs-toggle="dropdown" aria-expanded="false"> <i class='bx bx-category'></i>
-                            </a>
-                            <div class="dropdown-menu dropdown-menu-end">
-                                <div class="row row-cols-3 g-3 p-3">
-                                    <div class="col text-center">
-                                        <div class="app-box mx-auto bg-gradient-cosmic text-white"><i
-                                                class='bx bx-group'></i>
-                                        </div>
-                                        <div class="app-title">Teams</div>
-                                    </div>
-                                    <div class="col text-center">
-                                        <div class="app-box mx-auto bg-gradient-burning text-white"><i
-                                                class='bx bx-atom'></i>
-                                        </div>
-                                        <div class="app-title">Projects</div>
-                                    </div>
-                                    <div class="col text-center">
-                                        <div class="app-box mx-auto bg-gradient-lush text-white"><i
-                                                class='bx bx-shield'></i>
-                                        </div>
-                                        <div class="app-title">Tasks</div>
-                                    </div>
-                                    <div class="col text-center">
-                                        <div class="app-box mx-auto bg-gradient-kyoto text-dark"><i
-                                                class='bx bx-notification'></i>
-                                        </div>
-                                        <div class="app-title">Feeds</div>
-                                    </div>
-                                    <div class="col text-center">
-                                        <div class="app-box mx-auto bg-gradient-blues text-dark"><i
-                                                class='bx bx-file'></i>
-                                        </div>
-                                        <div class="app-title">Files</div>
-                                    </div>
-                                    <div class="col text-center">
-                                        <div class="app-box mx-auto bg-gradient-moonlit text-white"><i
-                                                class='bx bx-filter-alt'></i>
-                                        </div>
-                                        <div class="app-title">Alerts</div>
-                                    </div>
-                                </div>
-                            </div>
+                            <button  class="btn btn-danger " data-bs-toggle="modal" data-bs-target="#modaldangnhap" @click="Object.assign(khach_hang, v)">Đăng Nhập</button>
                         </li>
                         <li class="nav-item dropdown dropdown-large">
-                            <a class="nav-link dropdown-toggle dropdown-toggle-nocaret position-relative" href="#"
-                                role="button" data-bs-toggle="dropdown" aria-expanded="false"> <span
-                                    class="alert-count">7</span>
-                                <i class='bx bx-bell'></i>
-                            </a>
-                            <div class="dropdown-menu dropdown-menu-end">
-                                <a href="javascript:;">
-                                    <div class="msg-header">
-                                        <p class="msg-header-title">Notifications</p>
-                                        <p class="msg-header-clear ms-auto">Marks all as read</p>
-                                    </div>
-                                </a>
-                                <div class="header-notifications-list">
-                                    <a class="dropdown-item" href="javascript:;">
-                                        <div class="d-flex align-items-center">
-                                            <div class="notify bg-light-primary text-primary"><i
-                                                    class="bx bx-group"></i>
-                                            </div>
-                                            <div class="flex-grow-1">
-                                                <h6 class="msg-name">New Customers<span class="msg-time float-end">14
-                                                        Sec
-                                                        ago</span></h6>
-                                                <p class="msg-info">5 new user registered</p>
-                                            </div>
-                                        </div>
-                                    </a>
-                                    <a class="dropdown-item" href="javascript:;">
-                                        <div class="d-flex align-items-center">
-                                            <div class="notify bg-light-danger text-danger"><i
-                                                    class="bx bx-cart-alt"></i>
-                                            </div>
-                                            <div class="flex-grow-1">
-                                                <h6 class="msg-name">New Orders <span class="msg-time float-end">2 min
-                                                        ago</span></h6>
-                                                <p class="msg-info">You have recived new orders</p>
-                                            </div>
-                                        </div>
-                                    </a>
-                                    <a class="dropdown-item" href="javascript:;">
-                                        <div class="d-flex align-items-center">
-                                            <div class="notify bg-light-success text-success"><i class="bx bx-file"></i>
-                                            </div>
-                                            <div class="flex-grow-1">
-                                                <h6 class="msg-name">24 PDF File<span class="msg-time float-end">19 min
-                                                        ago</span></h6>
-                                                <p class="msg-info">The pdf files generated</p>
-                                            </div>
-                                        </div>
-                                    </a>
-                                    <a class="dropdown-item" href="javascript:;">
-                                        <div class="d-flex align-items-center">
-                                            <div class="notify bg-light-warning text-warning"><i class="bx bx-send"></i>
-                                            </div>
-                                            <div class="flex-grow-1">
-                                                <h6 class="msg-name">Time Response <span class="msg-time float-end">28
-                                                        min
-                                                        ago</span></h6>
-                                                <p class="msg-info">5.1 min avarage time response</p>
-                                            </div>
-                                        </div>
-                                    </a>
-                                    <a class="dropdown-item" href="javascript:;">
-                                        <div class="d-flex align-items-center">
-                                            <div class="notify bg-light-info text-info"><i
-                                                    class="bx bx-home-circle"></i>
-                                            </div>
-                                            <div class="flex-grow-1">
-                                                <h6 class="msg-name">New Product Approved <span
-                                                        class="msg-time float-end">2 hrs ago</span></h6>
-                                                <p class="msg-info">Your new product has approved</p>
-                                            </div>
-                                        </div>
-                                    </a>
-                                    <a class="dropdown-item" href="javascript:;">
-                                        <div class="d-flex align-items-center">
-                                            <div class="notify bg-light-danger text-danger"><i
-                                                    class="bx bx-message-detail"></i>
-                                            </div>
-                                            <div class="flex-grow-1">
-                                                <h6 class="msg-name">New Comments <span class="msg-time float-end">4 hrs
-                                                        ago</span></h6>
-                                                <p class="msg-info">New customer comments recived</p>
-                                            </div>
-                                        </div>
-                                    </a>
-                                    <a class="dropdown-item" href="javascript:;">
-                                        <div class="d-flex align-items-center">
-                                            <div class="notify bg-light-success text-success"><i
-                                                    class='bx bx-check-square'></i>
-                                            </div>
-                                            <div class="flex-grow-1">
-                                                <h6 class="msg-name">Your item is shipped <span
-                                                        class="msg-time float-end">5 hrs
-                                                        ago</span></h6>
-                                                <p class="msg-info">Successfully shipped your item</p>
-                                            </div>
-                                        </div>
-                                    </a>
-                                    <a class="dropdown-item" href="javascript:;">
-                                        <div class="d-flex align-items-center">
-                                            <div class="notify bg-light-primary text-primary"><i
-                                                    class='bx bx-user-pin'></i>
-                                            </div>
-                                            <div class="flex-grow-1">
-                                                <h6 class="msg-name">New 24 authors<span class="msg-time float-end">1
-                                                        day
-                                                        ago</span></h6>
-                                                <p class="msg-info">24 new authors joined last week</p>
-                                            </div>
-                                        </div>
-                                    </a>
-                                    <a class="dropdown-item" href="javascript:;">
-                                        <div class="d-flex align-items-center">
-                                            <div class="notify bg-light-warning text-warning"><i
-                                                    class='bx bx-door-open'></i>
-                                            </div>
-                                            <div class="flex-grow-1">
-                                                <h6 class="msg-name">Defense Alerts <span class="msg-time float-end">2
-                                                        weeks
-                                                        ago</span></h6>
-                                                <p class="msg-info">45% less alerts last 4 weeks</p>
-                                            </div>
-                                        </div>
-                                    </a>
-                                </div>
-                                <a href="javascript:;">
-                                    <div class="text-center msg-footer">View All Notifications</div>
-                                </a>
-                            </div>
+                        <button class="btn btn-danger m-2" data-bs-toggle="modal" data-bs-target="#modaldangky" @click="Object.assign(khach_hang_create, v)" >Đăng Ký</button>
                         </li>
-                        <li class="nav-item dropdown dropdown-large">
-                            <a class="nav-link dropdown-toggle dropdown-toggle-nocaret position-relative" href="#"
-                                role="button" data-bs-toggle="dropdown" aria-expanded="false"> <span
-                                    class="alert-count">8</span>
-                                <i class='bx bx-comment'></i>
-                            </a>
-                            <div class="dropdown-menu dropdown-menu-end">
-                                <a href="javascript:;">
-                                    <div class="msg-header">
-                                        <p class="msg-header-title">Messages</p>
-                                        <p class="msg-header-clear ms-auto">Marks all as read</p>
-                                    </div>
-                                </a>
-                                <div class="header-message-list">
-                                    <a class="dropdown-item" href="javascript:;">
-                                        <div class="d-flex align-items-center">
-                                            <div class="user-online">
-                                                <img src="../../assets/images/avatars/avatar-1.png" class="msg-avatar"
-                                                    alt="user avatar">
-                                            </div>
-                                            <div class="flex-grow-1">
-                                                <h6 class="msg-name">Daisy Anderson <span class="msg-time float-end">5
-                                                        sec
-                                                        ago</span></h6>
-                                                <p class="msg-info">The standard chunk of lorem</p>
-                                            </div>
-                                        </div>
-                                    </a>
-                                    <a class="dropdown-item" href="javascript:;">
-                                        <div class="d-flex align-items-center">
-                                            <div class="user-online">
-                                                <img src="../../assets/images/avatars/avatar-2.png" class="msg-avatar"
-                                                    alt="user avatar">
-                                            </div>
-                                            <div class="flex-grow-1">
-                                                <h6 class="msg-name">Althea Cabardo <span class="msg-time float-end">14
-                                                        sec ago</span></h6>
-                                                <p class="msg-info">Many desktop publishing packages</p>
-                                            </div>
-                                        </div>
-                                    </a>
-                                    <a class="dropdown-item" href="javascript:;">
-                                        <div class="d-flex align-items-center">
-                                            <div class="user-online">
-                                                <img src="../../assets/images/avatars/avatar-3.png" class="msg-avatar"
-                                                    alt="user avatar">
-                                            </div>
-                                            <div class="flex-grow-1">
-                                                <h6 class="msg-name">Oscar Garner <span class="msg-time float-end">8 min
-                                                        ago</span></h6>
-                                                <p class="msg-info">Various versions have evolved over</p>
-                                            </div>
-                                        </div>
-                                    </a>
-                                    <a class="dropdown-item" href="javascript:;">
-                                        <div class="d-flex align-items-center">
-                                            <div class="user-online">
-                                                <img src="../../assets/images/avatars/avatar-4.png" class="msg-avatar"
-                                                    alt="user avatar">
-                                            </div>
-                                            <div class="flex-grow-1">
-                                                <h6 class="msg-name">Katherine Pechon <span
-                                                        class="msg-time float-end">15
-                                                        min ago</span></h6>
-                                                <p class="msg-info">Making this the first true generator</p>
-                                            </div>
-                                        </div>
-                                    </a>
-                                    <a class="dropdown-item" href="javascript:;">
-                                        <div class="d-flex align-items-center">
-                                            <div class="user-online">
-                                                <img src="../../assets/images/avatars/avatar-5.png" class="msg-avatar"
-                                                    alt="user avatar">
-                                            </div>
-                                            <div class="flex-grow-1">
-                                                <h6 class="msg-name">Amelia Doe <span class="msg-time float-end">22 min
-                                                        ago</span></h6>
-                                                <p class="msg-info">Duis aute irure dolor in reprehenderit</p>
-                                            </div>
-                                        </div>
-                                    </a>
-                                    <a class="dropdown-item" href="javascript:;">
-                                        <div class="d-flex align-items-center">
-                                            <div class="user-online">
-                                                <img src="../../assets/images/avatars/avatar-6.png" class="msg-avatar"
-                                                    alt="user avatar">
-                                            </div>
-                                            <div class="flex-grow-1">
-                                                <h6 class="msg-name">Cristina Jhons <span class="msg-time float-end">2
-                                                        hrs
-                                                        ago</span></h6>
-                                                <p class="msg-info">The passage is attributed to an unknown</p>
-                                            </div>
-                                        </div>
-                                    </a>
-                                    <a class="dropdown-item" href="javascript:;">
-                                        <div class="d-flex align-items-center">
-                                            <div class="user-online">
-                                                <img src="../../assets/images/avatars/avatar-7.png" class="msg-avatar"
-                                                    alt="user avatar">
-                                            </div>
-                                            <div class="flex-grow-1">
-                                                <h6 class="msg-name">James Caviness <span class="msg-time float-end">4
-                                                        hrs
-                                                        ago</span></h6>
-                                                <p class="msg-info">The point of using Lorem</p>
-                                            </div>
-                                        </div>
-                                    </a>
-                                    <a class="dropdown-item" href="javascript:;">
-                                        <div class="d-flex align-items-center">
-                                            <div class="user-online">
-                                                <img src="../../assets/images/avatars/avatar-8.png" class="msg-avatar"
-                                                    alt="user avatar">
-                                            </div>
-                                            <div class="flex-grow-1">
-                                                <h6 class="msg-name">Peter Costanzo <span class="msg-time float-end">6
-                                                        hrs
-                                                        ago</span></h6>
-                                                <p class="msg-info">It was popularised in the 1960s</p>
-                                            </div>
-                                        </div>
-                                    </a>
-                                    <a class="dropdown-item" href="javascript:;">
-                                        <div class="d-flex align-items-center">
-                                            <div class="user-online">
-                                                <img src="../../assets/images/avatars/avatar-9.png" class="msg-avatar"
-                                                    alt="user avatar">
-                                            </div>
-                                            <div class="flex-grow-1">
-                                                <h6 class="msg-name">David Buckley <span class="msg-time float-end">2
-                                                        hrs
-                                                        ago</span></h6>
-                                                <p class="msg-info">Various versions have evolved over</p>
-                                            </div>
-                                        </div>
-                                    </a>
-                                    <a class="dropdown-item" href="javascript:;">
-                                        <div class="d-flex align-items-center">
-                                            <div class="user-online">
-                                                <img src="../../assets/images/avatars/avatar-10.png" class="msg-avatar"
-                                                    alt="user avatar">
-                                            </div>
-                                            <div class="flex-grow-1">
-                                                <h6 class="msg-name">Thomas Wheeler <span class="msg-time float-end">2
-                                                        days
-                                                        ago</span></h6>
-                                                <p class="msg-info">If you are going to use a passage</p>
-                                            </div>
-                                        </div>
-                                    </a>
-                                    <a class="dropdown-item" href="javascript:;">
-                                        <div class="d-flex align-items-center">
-                                            <div class="user-online">
-                                                <img src="../../assets/images/avatars/avatar-11.png" class="msg-avatar"
-                                                    alt="user avatar">
-                                            </div>
-                                            <div class="flex-grow-1">
-                                                <h6 class="msg-name">Johnny Seitz <span class="msg-time float-end">5
-                                                        days
-                                                        ago</span></h6>
-                                                <p class="msg-info">All the Lorem Ipsum generators</p>
-                                            </div>
-                                        </div>
-                                    </a>
-                                </div>
-                                <a href="javascript:;">
-                                    <div class="text-center msg-footer">View All Messages</div>
-                                </a>
-                            </div>
-                        </li>
+                  
                     </ul>
                 </div>
                 <div class="user-box dropdown">
@@ -400,6 +60,81 @@
             </nav>
         </div>
     </header>
+    <div class="modal fade" id="modaldangnhap" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="staticBackdropLabel">Đăng Nhập</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <div class="auth-bg">
+    <div class="auth-card">
+      <canvas ref="effectCanvas" class="effect-canvas"></canvas>
+      <form class="auth-form">
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" v-model="khach_hang.email" placeholder="Nhập vào Email" />
+        </div>
+        <div class="form-group">
+          <label>Mật Khẩu</label>
+          <input type="password" v-model="khach_hang.password" placeholder="Nhập vào Mật Khẩu" />
+        </div>
+      </form>
+    </div>
+  </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+        <button type="button" class="btn btn-primary" @click="actionDangNhap()" >Đăng Nhập</button>
+      </div>
+    </div>
+  </div>
+</div>
+    <div class="modal fade" id="modaldangky" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="staticBackdropLabel">Đăng Ký</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+          <div class="auth-bg">
+    <div class="auth-card">
+      <canvas ref="effectCanvas" class="effect-canvas"></canvas>
+      <form class="auth-form">
+        <div class="form-group">
+          <label>Họ Và Tên</label>
+          <input type="text" v-model="khach_hang_create.ho_va_ten" placeholder="Nhập vào họ và tên" />
+        </div>
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" v-model="khach_hang_create.email" placeholder="Nhập vào Email" />
+        </div>
+        <div class="form-group">
+          <label>Số Điện Thoại</label>
+          <input type="text" v-model="khach_hang_create.so_dien_thoai" placeholder="Nhập vào Số điện thoại" />
+        </div>
+        <div class="form-group">
+          <label>Mật Khẩu</label>
+          <input type="password" v-model="khach_hang_create.password" placeholder="Nhập vào Mật Khẩu" />
+        </div>
+        <div class="form-group">
+          <label>Nhập Lại Mật Khẩu</label>
+          <input type="password" v-model="khach_hang_create.re_password" placeholder="Nhập lại Mật Khẩu" />
+        </div>
+    
+      </form>
+    </div>
+  </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+        <button type="button" class="btn-auth" @click="actionDangKy()">Đăng Ký</button>
+      </div>
+    </div>
+  </div>
+</div>
 </template>
 <script>
 import { createToaster } from "@meforma/vue-toaster";
@@ -409,12 +144,48 @@ export default {
     data() {
         return {
             name_admin            : '',
+            khach_hang: {},
+            khach_hang_create: {}
+
         }
     },
     mounted() {
         this.name_admin = localStorage.getItem('ten_admin')
     },
     methods: {
+        actionDangKy() {
+      axios
+        .post('http://127.0.0.1:8000/khach-hang/signup/', this.khach_hang_create, {
+
+          })
+        .then((res) => {
+          if(res.data.status) {
+            toaster.success(res.data.message);
+            this.khach_hang_create = {};
+          } else {
+            toaster.error(res.data.message);
+          }
+        }); 
+    },
+        actionDangNhap() {
+        axios
+        .post('http://127.0.0.1:8000/khach-hang/login/', this.khach_hang,{
+        })
+        .then((res) => {
+          if (res.data.status == 1) {
+            console.log(res.data.chia_khoa);
+            toaster.success(res.data.message);
+            localStorage.setItem('chia_khoa', res.data.chia_khoa);
+            localStorage.setItem('ten_kh', res.data.ten_kh);
+            this.khach_hang = {};
+            this.$router.push('/');
+          } else if (res.data.status == 2) {
+            toaster.warning(res.data.message);
+          } else {
+            toaster.error(res.data.message);
+          }
+        })
+    },
         dangXuat() {
             const token = localStorage.getItem("chia_khoa");
             axios
@@ -427,7 +198,7 @@ export default {
                     if (res.data.status) {
                         toaster.success(res.data.message);
                         localStorage.setItem("chia_khoa", "");
-                        this.$router.push("dang-nhap");
+                        this.$router.push("/");
                     } else {
                         toaster.error(res.data.message);
                     }
@@ -445,7 +216,7 @@ export default {
                     if (res.data.status) {
                         toaster.success(res.data.message);
                         localStorage.setItem("chia_khoa", "");
-                        this.$router.push("dang-nhap");
+                        this.$router.push("/");
                     } else {
                         toaster.error(res.data.message);
                     }
@@ -454,4 +225,105 @@ export default {
     },
 }
 </script>
-<style></style>
+<style>
+/* Định dạng cho modal */
+.modal-content {
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Định dạng cho tiêu đề modal */
+.modal-header {
+    border-bottom: none;
+    background-color: #f8f9fa;
+}
+
+/* Định dạng cho tiêu đề */
+.modal-title {
+    font-size: 1.5rem;
+    color: #333;
+}
+
+/* Định dạng cho các nhóm form */
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+/* Định dạng cho nhãn */
+label {
+    font-weight: bold;
+    color: #555;
+}
+
+/* Định dạng cho input */
+input[type="email"],
+input[type="password"],
+input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    transition: border-color 0.3s;
+}
+
+/* Định dạng cho input khi focus */
+input[type="email"]:focus,
+input[type="password"]:focus,
+input[type="text"]:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+/* Định dạng cho nút */
+.btn {
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-size: 1rem;
+}
+
+/* Định dạng cho nút hủy */
+.btn-secondary {
+    background-color: #6c757d;
+    border: none;
+}
+
+/* Định dạng cho nút đăng nhập và đăng ký */
+.btn-primary,
+.btn-auth {
+    background-color: #007bff;
+    border: none;
+}
+
+/* Định dạng cho nút khi hover */
+.btn:hover {
+    opacity: 0.9;
+}
+
+/* Định dạng cho nền của form */
+.auth-bg {
+    background-color: #f0f2f5;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Định dạng cho card */
+.auth-card {
+    position: relative;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Định dạng cho canvas */
+.effect-canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    border-radius: 10px;
+}
+
+</style>

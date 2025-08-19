@@ -23,7 +23,8 @@ BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 # Load environment variables
 load_dotenv()
-
+MEDIA_URL = '/media/'
+MEDIA_ROOT = os.path.join(BASE_DIR, 'media')
 # OpenAI Configuration
 # API key mới từ tài khoản OpenAI
 OPENAI_API_KEY = os.getenv('OPENAI_API_KEY',"keyyy" )
